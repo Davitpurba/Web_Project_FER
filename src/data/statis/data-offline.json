@@ -1,0 +1,603 @@
+{
+  "region": [
+    {
+      "code": "JPN-01",
+      "name": "Japan",
+      "slug": "japan-unlimited",
+      "continent": "Asia",
+      "flag": "JP",
+      "currency": "JPY",
+      "dialCode": "+81",
+      "isActive": true
+    },
+    {
+      "code": "IDN-02",
+      "name": "Indonesia",
+      "slug": "indonesia-unlimited",
+      "continent": "Asia",
+      "flag": "ID",
+      "currency": "IDR",
+      "dialCode": "+62",
+      "isActive": true
+    },
+    {
+      "code": "SGP-03",
+      "name": "Singapore",
+      "slug": "singapore-unlimited",
+      "continent": "Asia",
+      "flag": "SG",
+      "currency": "SGD",
+      "dialCode": "+65",
+      "isActive": true
+    },
+    {
+      "code": "THA-04",
+      "name": "Thailand",
+      "slug": "thailand-unlimited",
+      "continent": "Asia",
+      "flag": "TH",
+      "currency": "THB",
+      "dialCode": "+66",
+      "isActive": true
+    },
+    {
+      "code": "MYS-05",
+      "name": "Malaysia",
+      "slug": "malaysia-unlimited",
+      "continent": "Asia",
+      "flag": "MY",
+      "currency": "MYR",
+      "dialCode": "+60",
+      "isActive": true
+    },
+    {
+      "code": "KOR-06",
+      "name": "South Korea",
+      "slug": "south-korea-unlimited",
+      "continent": "Asia",
+      "flag": "KR",
+      "currency": "KRW",
+      "dialCode": "+82",
+      "isActive": true
+    },
+    {
+      "code": "USA-07",
+      "name": "United States",
+      "slug": "united-states-unlimited",
+      "continent": "North America",
+      "flag": "US",
+      "currency": "USD",
+      "dialCode": "+1",
+      "isActive": true
+    },
+    {
+      "code": "AUS-08",
+      "name": "Australia",
+      "slug": "australia-unlimited",
+      "continent": "Oceania",
+      "flag": "AU",
+      "currency": "AUD",
+      "dialCode": "+61",
+      "isActive": true
+    },
+    {
+      "code": "GBR-09",
+      "name": "United Kingdom",
+      "slug": "united-kingdom-unlimited",
+      "continent": "Europe",
+      "flag": "GB",
+      "currency": "GBP",
+      "dialCode": "+44",
+      "isActive": true
+    },
+    {
+      "code": "DEU-10",
+      "name": "Germany",
+      "slug": "germany-unlimited",
+      "continent": "Europe",
+      "flag": "DE",
+      "currency": "EUR",
+      "dialCode": "+49",
+      "isActive": true
+    },
+    {
+      "code": "FRA-11",
+      "name": "France",
+      "slug": "france-unlimited",
+      "continent": "Europe",
+      "flag": "FR",
+      "currency": "EUR",
+      "dialCode": "+33",
+      "isActive": true
+    },
+    {
+      "code": "ITA-12",
+      "name": "Italy",
+      "continent": "Europe",
+      "flag": "IT",
+      "currency": "EUR",
+      "dialCode": "+39",
+      "isActive": true
+    },
+    {
+      "code": "ESP-13",
+      "name": "Spain",
+      "continent": "Europe",
+      "flag": "ES",
+      "currency": "EUR",
+      "dialCode": "+34",
+      "isActive": true
+    },
+    {
+      "code": "NLD-14",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "flag": "NL",
+      "currency": "EUR",
+      "dialCode": "+31",
+      "isActive": true
+    },
+    {
+      "code": "CHE-15",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "flag": "CH",
+      "currency": "CHF",
+      "dialCode": "+41",
+      "isActive": true
+    }
+  ],
+  "provider": {
+    "id": "prov_001",
+    "name": "GlobalESIMProvider",
+    "type": "API",
+    "baseUrl": "https://api.provider.com",
+    "status": "ACTIVE"
+  },
+
+  "product": [
+    {
+      "id": "esim_unli_jp",
+      "name": "Japan",
+      "slug": "japan-unlimited",
+      "description": "Unlimited data Japan",
+      "regionCode": "JP",
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "4G/5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 15.0,
+        "sellingPrice": 19.99,
+        "resellerPrice": 17.5,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_id",
+      "name": "Indonesia",
+      "slug": "indonesia-unlimited",
+      "description": "Unlimited data Indonesia",
+      "regionCode": "ID",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "4G/5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 3,
+          "fupUnit": "GB",
+          "dailyReset": true,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 8.0,
+        "sellingPrice": 11.99,
+        "resellerPrice": 10.5,
+        "margin": 3.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_sg",
+      "name": "Singapore",
+      "slug": "singapore-unlimited",
+      "description": "Unlimited data Singapore",
+      "regionCode": "SG",
+      "image": "https://images.unsplash.com/photo-1508964942454-1a56651d54ac?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 18.0,
+        "sellingPrice": 22.99,
+        "resellerPrice": 20.0,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_th",
+      "name": "Thailand",
+      "slug": "thailand-unlimited",
+      "description": "Unlimited data Thailand",
+      "regionCode": "TH",
+      "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "4G/5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 4,
+          "fupUnit": "GB",
+          "dailyReset": true,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 10.0,
+        "sellingPrice": 13.99,
+        "resellerPrice": 12.0,
+        "margin": 3.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_my",
+      "name": "Malaysia",
+      "slug": "malaysia-unlimited",
+      "description": "Unlimited data Malaysia",
+      "regionCode": "MY",
+      "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "4G/5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 3,
+          "fupUnit": "GB",
+          "dailyReset": true,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 9.0,
+        "sellingPrice": 12.99,
+        "resellerPrice": 11.0,
+        "margin": 3.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_kr",
+      "name": "South Korea",
+      "slug": "south-korea-unlimited",
+      "description": "Unlimited data South Korea",
+      "regionCode": "KR",
+      "image": "https://images.unsplash.com/photo-1549693578-d683be217e58?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 16.0,
+        "sellingPrice": 20.99,
+        "resellerPrice": 18.5,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_us",
+      "name": "United States",
+      "slug": "united-states-unlimited",
+      "description": "Unlimited data United States",
+      "regionCode": "US",
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 20.0,
+        "sellingPrice": 25.99,
+        "resellerPrice": 23.0,
+        "margin": 5.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_au",
+      "name": "Australia",
+      "slug": "australia-unlimited",
+      "description": "Unlimited data Australia",
+      "regionCode": "AU",
+      "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8d46d?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 18.0,
+        "sellingPrice": 23.99,
+        "resellerPrice": 21.0,
+        "margin": 5.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_uk",
+      "name": "United Kingdom",
+      "slug": "united-kingdom-unlimited",
+      "description": "Unlimited data United Kingdom",
+      "regionCode": "GB",
+      "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 17.0,
+        "sellingPrice": 21.99,
+        "resellerPrice": 19.5,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_de",
+      "name": "Germany",
+      "slug": "germany-unlimited",
+      "description": "Unlimited data Germany",
+      "regionCode": "DE",
+      "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 17.0,
+        "sellingPrice": 21.99,
+        "resellerPrice": 19.5,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    },
+    {
+      "id": "esim_unli_fr",
+      "name": "France",
+      "slug": "france-unlimited",
+      "description": "Unlimited data France",
+      "regionCode": "FR",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1170",
+      "providerId": "prov_001",
+      "network": "5G",
+      "dataPlan": {
+        "planType": "UNLIMITED",
+        "quota": null,
+        "policies": {
+          "fupEnabled": true,
+          "fupLimit": 5,
+          "fupUnit": "GB",
+          "dailyReset": false,
+          "throttleSpeedKbps": 512
+        }
+      },
+      "validity": null,
+      "pricing": {
+        "currency": "USD",
+        "costPrice": 17.0,
+        "sellingPrice": 21.99,
+        "resellerPrice": 19.5,
+        "margin": 4.99
+      },
+      "stockType": "ON_DEMAND",
+      "status": "ACTIVE",
+      "createdAt": "2026-03-04T10:00:00Z"
+    }
+  ],
+  "customer": {
+    "id": "cust_001",
+    "fullName": "Davit Purba",
+    "email": "davit@email.com",
+    "phone": "+628123456789",
+    "country": "ID",
+    "createdAt": "2026-03-04T10:05:00Z"
+  },
+
+  "order": {
+    "id": "order_001",
+    "orderNumber": "INV-20260304-0001",
+    "customerId": "cust_001",
+    "items": [
+      {
+        "productId": "esim_unli_jp_7d",
+        "productName": "Japan Unlimited",
+        "quantity": 1,
+        "unitPrice": 19.99,
+        "totalPrice": 19.99
+      }
+    ],
+    "subtotal": 19.99,
+    "tax": 0,
+    "totalAmount": 19.99,
+    "currency": "USD",
+    "paymentStatus": "PAID",
+    "orderStatus": "COMPLETED",
+    "createdAt": "2026-03-04T10:10:00Z"
+  },
+
+  "payment": {
+    "id": "pay_001",
+    "orderId": "order_001",
+    "method": "MIDTRANS",
+    "transactionId": "trx_88997766",
+    "amount": 19.99,
+    "currency": "USD",
+    "status": "SUCCESS",
+    "paidAt": "2026-03-04T10:12:00Z"
+  },
+
+  "activation": {
+    "id": "act_001",
+    "orderId": "order_001",
+    "productId": "esim_unli_jp_7d",
+    "providerId": "prov_001",
+    "iccid": "8901234567890123456",
+    "imsi": "440991234567890",
+    "activationCode": "LPA:1$provider.com$XYZ123ABC",
+    "manualCode": "XYZ123ABC",
+    "smdpAddress": "provider.com",
+    "qrCodeUrl": "https://cdn.yoursystem.com/esim/qr/act_001.png",
+    "activationStatus": "READY",
+    "installedAt": null,
+    "activatedAt": null,
+    "expiredAt": "2026-03-11T10:12:00Z",
+    "usage": {
+      "totalUsedMb": 0,
+      "lastSyncAt": null
+    }
+  },
+
+  "reseller": {
+    "id": "res_001",
+    "name": "TravelAgent Bali",
+    "markupType": "FIXED",
+    "markupValue": 2.5,
+    "balance": 500.0,
+    "status": "ACTIVE"
+  },
+
+  "lifecycleStatus": {
+    "orderStatus": [
+      "PENDING",
+      "PAID",
+      "PROCESSING",
+      "COMPLETED",
+      "FAILED",
+      "CANCELLED"
+    ],
+    "activationStatus": [
+      "READY",
+      "INSTALLED",
+      "ACTIVATED",
+      "SUSPENDED",
+      "EXPIRED",
+      "FAILED"
+    ],
+    "paymentStatus": ["PENDING", "SUCCESS", "FAILED", "REFUNDED"]
+  }
+}
